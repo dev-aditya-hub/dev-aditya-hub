@@ -32,6 +32,7 @@ Open to:    GSoC · LFX Mentorship · upstream collaboration
 ## `> upstream.contributions`
 
 **38 merged across 8 projects**, from a CNCF Graduated project to a 28k-star editor.
+<sub>Merge counts and star counts verified December 2026.</sub>
 
 | Project | Stars | Merged | What I work on |
 |---|---:|---:|---|
