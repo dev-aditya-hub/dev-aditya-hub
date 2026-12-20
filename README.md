@@ -4,8 +4,8 @@
 
 <br/><br/>
 
-[![Merged](https://img.shields.io/badge/merged_upstream-38_PRs-238636?style=flat-square&labelColor=0D1117)](https://github.com/pulls?q=is%3Apr+author%3Adev-aditya-hub+is%3Amerged)
-[![Projects](https://img.shields.io/badge/projects-8-1F6FEB?style=flat-square&labelColor=0D1117)](https://github.com/pulls?q=is%3Apr+author%3Adev-aditya-hub)
+[![Merged](https://img.shields.io/badge/merged_upstream-38_PRs-238636?style=flat-square&labelColor=0D1117)](https://github.com/search?q=is%3Apr+author%3Adev-aditya-hub+is%3Amerged&type=pullrequests)
+[![Projects](https://img.shields.io/badge/projects-8-1F6FEB?style=flat-square&labelColor=0D1117)](https://github.com/search?q=is%3Apr+author%3Adev-aditya-hub&type=pullrequests)
 [![Focus](https://img.shields.io/badge/focus-Kubernetes_·_CI%2FCD_·_supply_chain-8957E5?style=flat-square&labelColor=0D1117)](#-upstreamcontributions)
 
 </div>
@@ -140,7 +140,7 @@ Also in flight: [chaos-mesh](https://github.com/chaos-mesh/chaos-mesh) (8k ⭐),
 <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 &nbsp;
-<a href="https://github.com/pulls?q=is%3Apr+author%3Adev-aditya-hub+is%3Amerged">
+<a href="https://github.com/search?q=is%3Apr+author%3Adev-aditya-hub+is%3Amerged&type=pullrequests">
 <img src="https://img.shields.io/badge/MERGED_WORK-181717?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests"/>
 </a>
 
