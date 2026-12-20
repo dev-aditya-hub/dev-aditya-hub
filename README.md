@@ -1,8 +1,8 @@
 <div align="center">
 
-# Aditya Amol Kuchekar
+<img src="./banner.png" width="100%" alt="Aditya Amol Kuchekar — DevOps, Platform Engineering, Open Source. Bengaluru, India" />
 
-**DevOps & Platform Engineering** &nbsp;·&nbsp; **Upstream Contributor**
+<br/><br/>
 
 [![Merged](https://img.shields.io/badge/merged_upstream-38_PRs-238636?style=flat-square&labelColor=0D1117)](https://github.com/pulls?q=is%3Apr+author%3Adev-aditya-hub+is%3Amerged)
 [![Projects](https://img.shields.io/badge/projects-8-1F6FEB?style=flat-square&labelColor=0D1117)](https://github.com/pulls?q=is%3Apr+author%3Adev-aditya-hub)
